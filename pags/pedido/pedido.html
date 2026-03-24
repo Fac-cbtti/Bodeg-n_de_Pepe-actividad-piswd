@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="pedido.css">
+    <title>Pedido</title>
+</head>
+<body>
+    <header>
+        <a href="/pags/index/index.html" class="btn">Inicio</a>
+        <img src="/img/logo.png" alt="Logo El Bodegón de Pepe" class="logo logo-nav">
+        <a href="/pags/menu/menu.html" class="btn">Menú</a>
+    </header>
+
+
+    <main>
+        <div class="card">
+            <form action="" class="formulario" id="formPedido">
+                <h3>Pedido</h3>
+
+                <div class="producto">
+                    <select name="producto[]">
+                        <option value="PizzaM">Pizza Muzzarella</option>
+                        <option value="PizzaN">Pizza Napolitana</option>
+                        <option value="PizzaF">Pizza Fugazzeta</option>
+                        <option value="PizzaJ">Pizza Jamón</option>
+                        <option value="Empanada">Empanada</option>
+                        <option value="Bebida">Bebida</option>
+                    </select>
+                    <div>
+                        <label for="">Cantidad:</label>
+                        <input type="number" name="cantidad[]" min="1" value="1">
+                    </div>
+                </div>
+
+                <button type="button" id="agregarProducto" class="btn_form">Agregar otro producto</button>
+
+                <h3>Método de entrega</h3>
+
+                <div class="metodo">
+                    <label>
+                        <input type="radio" name="entrega" value="retiro" checked>
+                        Retiro en local
+                    </label>
+                    <label>
+                        <input type="radio" name="entrega" value="domicilio">
+                        Envío a domicilio
+                    </label>
+                </div>
+
+                <h3>Datos del cliente</h3>
+
+                <input type="text" placeholder="Nombre" required>
+                <input type="text" placeholder="Dirección" required>
+                <input type="tel" placeholder="Teléfono" required>
+
+                <button type="submit" class="btn_form">Enviar pedido</button>
+
+            </form>
+        </div>
+        <div class="caja_mensaje">
+            <p id="mensaje"></p>
+        </div>
+        
+    </main>
+
+    <footer>
+        <div class="footer_nav">
+            <a href="/pags/faq/faq.html" class="btn">FAQ</a>
+            <a href="/pags/sobrenosotros/sobrenos.html" class="btn">Sobre nosotros</a>
+            <a href="/pags/reseñas/reseñas.html" class="btn">Reseñas</a>
+        </div>
+
+        <div class="footer_info">
+            <div class="footer_contacto">
+                <p>25 de Mayo 374, Morón, Buenos Aires</p>
+                <p>Lun a Sab: 11:00 - 22:00</p>
+                <p>WhatsApp: 11 1234-5678</p>
+            </div>
+
+            <div class="footer_redes">
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                    @BodegóndePepeOk
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                    @BodegóndePepeOk
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                    @BodegóndePepeOk
+                </a>
+            </div>
+        </div>
+        <p class="footer_copy">© 2025 El Bodegón de Pepe</p>
+    </footer>
+    <script src="pedido.js"></script>
+</body>
+</html>

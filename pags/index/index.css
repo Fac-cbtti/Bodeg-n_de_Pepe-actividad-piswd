@@ -1,0 +1,300 @@
+@view-transition{
+    navigation: auto;
+}
+
+:root{
+    /* Colores principales */
+    --principal-rojoladrillo: #8B2500; /* Color de encabezados (h1, h2...) */
+    --principal-naranja: #E8692A; /* Color de acento (borders, botones, etc) */
+    --principal-crema: #F5F0E8; /* Alternativa cálida para fondos */
+    --principal-marron: #6B3A1F; /* Secciones para dar contraste */
+
+    /* Colores de apoyo para bordes, detalles, etc.*/
+    --apoyo-blanco: #FFFFFF;
+    --apoyo-gris: #3D3D3A;
+    --apoyo-naranja: #F5C4A0;
+    
+    --fuente-titulos: 'Fraunces', serif;
+    --fuente-cuerpos: 'DM Sans', sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-optical-sizing: auto;
+    font-size: 16px;
+    line-height: 1.7;
+    background-color: black;
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+    font-optical-sizing: auto;
+    font-variation-settings: "SOFT" 0, "WONK" 0;
+    color: #8B2500;
+}
+
+p{
+    font-family: var(--fuente-cuerpos);
+}
+
+header{
+    background-color: var(--principal-crema);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 60px;
+}
+
+.logo{
+    border-radius: 40px;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+    box-shadow: var(--apoyo-gris);
+}
+
+.bienvenida{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.bienvenida h1 {
+    font-size: 3.3rem;
+    margin-bottom: 15px;
+}
+
+.bienvenida p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: var(--apoyo-gris);
+}
+
+/* Botones */
+
+.seccion_imagen{
+    background-image: url(/img/comidasmenu.png);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.contenedor_botones{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.contenedor_botones .btn{
+    font-family: var(--fuente-titulos);
+    background-color: var(--principal-rojoladrillo);
+    color: var(--principal-crema);
+    border: 1px solid var(--apoyo-naranja);
+    padding: 16px 32px;
+    font-size: 30px;
+    border-radius: 12px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: auto;
+    text-decoration: none;
+}
+
+.contenedor_botones .btn:hover {
+    background: var(--apoyo-naranja);
+    color: var(--apoyo-gris);
+    transform: translateY(-8px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--principal-naranja);
+}
+
+.contenedor_botones .btn:active {
+    background-color: var(--principal-naranja);
+    color: var(--apoyo-blanco);
+    transform: scale(0.95);
+}
+
+/* Carta */
+
+.carta_contenedor{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.carta {
+    width: 200px;
+    height: 250px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);;
+}
+
+.texto-lateral {
+  max-width: 400px;    /* Evita que el texto se estire demasiado */
+}
+/* FOOTER */
+
+footer{
+    border-top: 2px solid var(--apoyo-gris);
+    background-color: var(--principal-marron);
+    color: var(--principal-crema);
+    padding: 40px 60px 20px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-family: var(--fuente-cuerpos);
+}
+
+.footer_info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.footer_contacto p {
+    margin: 0 0 6px;
+    font-size: 14px;
+    color: var(--principal-crema);
+    line-height: 1.6;
+}
+
+.footer_nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.footer_copy {
+    text-align: center;
+    font-size: 12px;
+    color: var(--apoyo-naranja);
+    margin: 0;
+    padding-top: 16px;
+    border-top: 0.5px solid var(--apoyo-naranja);
+}
+
+
+footer .btn{
+    background-color: var(--principal-naranja);
+    color: var(--principal-crema);
+    border: 1px solid var(--apoyo-naranja);
+    border-radius: 10px;
+    font-size: 15px;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+footer .btn:hover{
+    background-color: var(--apoyo-naranja);
+    color: var(--principal-marron);
+    border-color: var(--principal-naranja);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+footer .btn:active{
+    background-color: var(--principal-marron);
+    color: var(--apoyo-naranja);
+    border-color: var(--principal-naranja);
+    transform: scale(0.95);
+}
+
+.footer_redes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer_redes a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--principal-naranja);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer_redes a:hover {
+    color: var(--apoyo-blanco);
+}
+
+.footer_redes i {
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    
+    /* HEADER */
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 80%;
+    }
+
+    .bienvenida {
+        width: 100%;
+    }
+
+    .bienvenida h1 {
+        font-size: 2rem;
+    }
+
+    .bienvenida p {
+        font-size: 1rem;
+    }
+
+    /* BOTONES */
+    .contenedor_botones {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contenedor_botones .btn {
+        font-size: 18px;
+        padding: 12px 20px;
+        width: 80%;
+        text-align: center;
+    }
+
+    /* SECCIÓN IMAGEN */
+    .seccion_imagen {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    /* FOOTER */
+    .footer_info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer_redes {
+        align-items: center;
+    }
+}

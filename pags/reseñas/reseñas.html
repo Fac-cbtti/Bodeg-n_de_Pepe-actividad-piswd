@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="reseñas.css">
+    <title>Reseñas</title>
+</head>
+<body>
+    <header>
+        <a href="/pags/index/index.html" class="btn">Inicio</a>
+        <img src="/img/logo.png" alt="Logo El Bodegón de Pepe" class="logo logo-nav">
+        <a href="/pags/menu/menu.html" class="btn">Menú</a>
+    </header>
+
+    <main class="contenedor_reseñas">
+        <div class="lado1">
+            <form action="" id="form_reseña">
+                <h3>Ingrese su reseña</h3>
+                <br><br>
+                <label for="">Nombre:</label>
+                <input type="text" required>
+                <br><br>
+                <label for="">Apellido:</label>
+                <input type="text" required>
+                <br><br>
+                <label for="">E-mail</label>
+                <input type="email" required>
+                <br><br>
+                <label for="">Reseña:</label>
+                <input type="text" class="reseña" required>
+                <br><br>
+                <button type="submit">Enviar reseña</button>
+            </form>
+        </div>
+
+        <div class="lado2">
+            <h3>Reseñas de otros usuarios</h3>
+            <br>
+            <div class="lista_reseñas">
+
+                <div class="card_reseña">
+                    <h4>Juan Pérez</h4>
+                    <p>"La comida es excelente, volvería sin dudarlo."</p>
+                </div>
+
+                <div class="card_reseña">
+                    <h4>María Gómez</h4>
+                    <p>"Muy buena atención y precios accesibles."</p>
+                </div>
+
+                <div class="card_reseña">
+                    <h4>Daniel Álvarez</h4>
+                    <p>"Muy lindo el local, recomendado para ir en familia."</p>
+                </div>
+            </div>
+        </div>
+        <p id="mensaje"></p>
+    </main>
+
+    <footer>
+        <div class="footer_nav">
+            <a href="/pags/faq/faq.html" class="btn">FAQ</a>
+            <a href="/pags/sobrenosotros/sobrenos.html" class="btn">Sobre nosotros</a>
+        </div>
+    
+        <div class="footer_info">
+            <div class="footer_contacto">
+                <p>25 de Mayo 374, Morón, Buenos Aires</p>
+                <p>Lun a Sab: 11:00 - 22:00</p>
+                <p>WhatsApp: 11 1234-5678</p>
+            </div>
+
+            <div class="footer_redes">
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                    @BodegóndePepeOk
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                    @BodegóndePepeOk
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                    @BodegóndePepeOk
+                </a>
+            </div>
+        </div>
+        <p class="footer_copy">© 2025 El Bodegón de Pepe</p>
+    </footer>
+    <script src="reseñas.js"></script>
+</body>
+</html>
